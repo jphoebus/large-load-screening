@@ -1,6 +1,6 @@
 # Which Data Center Load Counts: How Six PJM States Screen Large-Load Requests
 
-How Pennsylvania, Virginia, Ohio, Maryland, New Jersey, and Illinois screen data center electricity requests before they count in the load forecasts that set PJM's capacity needs: forecast review, contract terms, collateral, duplicate-request disclosure, and public reporting. Current as of November 29, 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, New Jersey, and Illinois screen data center electricity requests before they count in the load forecasts that set PJM's capacity needs: forecast review, contract terms, collateral, duplicate-request disclosure, and public reporting. Current as of December 3, 2026.
 
 **Interactive version:** [jphoebus.github.io/large-load-screening](https://jphoebus.github.io/large-load-screening/)
 
@@ -29,9 +29,10 @@ PJM's capacity auctions buy enough supply to meet a forecast, and data center re
 - Fall 2026: How PJM responds to FERC's October 9 order, and whether states set their own terms for serving new large loads.
 - November 13, 2026: Initial briefs due in FERC's paper hearing on the backstop.
 - November 15, 2026: Illinois' first integrated resource plan under the CRGA Act.
-- November 23, 2026: Requested deadline for PJM board’s written response to the consumer advocates’ letter (as reported).
+- December 8, 2026: Date by which the consumer advocates asked FERC to rule on their complaint to postpone the 2029/30 auction (Docket EL27-21-000).
 - December 8-11, 2026: Maryland PSC hearings on the BGE, Pepco, and Delmarva large-load tariff.
 - December 9-15, 2026: PJM base capacity auction for 2029/30.
+- December 18, 2026: PJM's answer to the consumer advocates' complaint is due, unless FERC grants PJM's request to extend it to Jan. 8, 2027.
 - January 1, 2027: Virginia's GS-5 rate class takes effect.
 - January 2027: PJM's 2027 long-term load forecast, after its Load Analysis Subcommittee reviews utilities' requested large-load adjustments. The forecast feeds the backstop procurement target (as reported).
 - February 28, 2027: PJM's reliability backstop procurement takes effect, with cost allocation still before FERC.
@@ -48,7 +49,7 @@ The full comparison is in [large-load-screening.csv](large-load-screening.csv), 
 
 On FERC's October 9, 2026 order: [FERC order, PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, Docket ER26-3515-000 (Oct. 9, 2026)](https://elibrary.ferc.gov/eLibrary/docinfo?accession_number=20261009-3055); Utility Dive, ["FERC rejects PJM large-load plan,"](https://www.utilitydive.com/news/ferc-pjm-large-load-interconnection-iras-byonc/832716/) October 12, 2026.
 
-On the consumer advocates' request to postpone the 2029/30 capacity auction: [Utility Dive, consumer advocates' request to postpone the 2029/30 capacity auction](https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/), Nov. 19, 2026.
+On the consumer advocates' request to postpone the 2029/30 capacity auction: [Utility Dive, consumer advocates' request to postpone the 2029/30 capacity auction](https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/), Nov. 19, 2026; [PJM Board response to consumer advocates](https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261125-board-response-to-the-consumer-advocates-letter-urging-postponement-of-upcoming-bra.pdf), Nov. 25, 2026; [PJM answer, Docket EL27-21-000](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261130-el27-21-000.pdf), Nov. 30, 2026.
 
 ## Related projects
 
