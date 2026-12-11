@@ -1,6 +1,6 @@
 # Which Data Center Load Counts: How Six PJM States Screen Large-Load Requests
 
-How Pennsylvania, Virginia, Ohio, Maryland, New Jersey, and Illinois screen data center electricity requests before they count in the load forecasts that set PJM's capacity needs: forecast review, contract terms, collateral, duplicate-request disclosure, and public reporting. Current as of December 9, 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, New Jersey, and Illinois screen data center electricity requests before they count in the load forecasts that set PJM's capacity needs: forecast review, contract terms, collateral, duplicate-request disclosure, and public reporting. Current as of December 11, 2026.
 
 **Interactive version:** [jphoebus.github.io/large-load-screening](https://jphoebus.github.io/large-load-screening/)
 
@@ -32,7 +32,7 @@ PJM's capacity auctions buy enough supply to meet a forecast, and data center re
 - December 8, 2026: Date by which the consumer advocates asked FERC to rule on their complaint to postpone the 2029/30 auction (Docket EL27-21-000).
 - December 8-11, 2026: Maryland PSC hearings on the BGE, Pepco, and Delmarva large-load tariff.
 - December 9-15, 2026: PJM base capacity auction for 2029/30.
-- December 18, 2026: PJM's answer to the consumer advocates' complaint is due, unless FERC grants PJM's request to extend it to Jan. 8, 2027.
+- December 17, 2026: Deadline for answers, interventions and comments on the consumer advocates' complaint (Docket EL27-21-000).
 - January 1, 2027: Virginia's GS-5 rate class takes effect.
 - January 2027: PJM's 2027 long-term load forecast, after its Load Analysis Subcommittee reviews utilities' requested large-load adjustments. The forecast feeds the backstop procurement target (as reported).
 - February 28, 2027: PJM's reliability backstop procurement takes effect, with cost allocation still before FERC.
