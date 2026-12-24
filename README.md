@@ -27,7 +27,7 @@ PJM's capacity auctions buy enough supply to meet a forecast, and data center re
 ## What to watch
 
 - January 1, 2027: Virginia's GS-5 rate class takes effect.
-- January 8, 2027: Post-hearing comments due at the Maryland PSC on the BGE, Pepco, and Delmarva large-load tariff (PC72).
+- January 8, 2027: Post-hearing comments due at the Maryland PSC on the utilities' proposed large-load tariffs (PC 72).
 - January 2027: PJM's 2027 long-term load forecast, after its Load Analysis Subcommittee reviews utilities' requested large-load adjustments. The forecast feeds the backstop procurement target (as reported).
 - February 28, 2027: PJM's reliability backstop procurement takes effect, with cost allocation still before FERC.
 - March 1-28, 2027: PJM's proposed bid window for the reliability backstop procurement, with the final procurement target set April 28 and results May 10, if FERC accepts the amended filing.
